@@ -1,1 +1,1 @@
-# DeepMiniLotek-
+# DeepMiniLotek
